@@ -1,0 +1,51 @@
+# Core Dependencies
+python-dotenv>=1.0.0
+pyyaml>=6.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Deep Learning & Transformers
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.24.0
+safetensors>=0.4.0
+
+# Quantization Support
+auto-gptq>=0.5.0
+optimum>=1.14.0
+bitsandbytes>=0.41.0
+
+# LeRobot Framework
+lerobot>=0.1.0
+gymnasium>=0.29.0
+
+# Vision & Image Processing
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Gaussian Process & Motion Smoothing
+GPy>=1.10.0
+scikit-learn>=1.3.0
+
+# Data Storage
+h5py>=3.9.0
+pandas>=2.0.0
+
+# Ollama/LLama.cpp Integration
+ollama>=0.1.0
+llama-cpp-python>=0.2.0
+
+# Utilities
+tqdm>=4.66.0
+loguru>=0.7.0
+rich>=13.5.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+
+# Development
+black>=23.9.0
+flake8>=6.1.0
+mypy>=1.5.0
