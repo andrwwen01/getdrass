@@ -1,0 +1,14 @@
+## This file is a sample configuration file.
+# Copy this file to 'local.properties' and update the path to your Android SDK.
+#
+# Location of the SDK. This is only used by Gradle.
+sdk.dir=/path/to/your/android-sdk
+
+# For Windows users:
+# sdk.dir=C:\\Users\\YourUsername\\AppData\\Local\\Android\\Sdk
+
+# For macOS users:
+# sdk.dir=/Users/YourUsername/Library/Android/sdk
+
+# For Linux users:
+# sdk.dir=/home/yourusername/Android/Sdk
