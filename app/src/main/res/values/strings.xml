@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">双屏播放器</string>
+    <string name="main_screen">主屏</string>
+    <string name="secondary_screen">副屏</string>
+    <string name="playlist">播放列表</string>
+    <string name="add_media">添加媒体</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="next">下一个</string>
+    <string name="previous">上一个</string>
+    <string name="delete">删除</string>
+    <string name="settings">设置</string>
+    <string name="image_duration">图片显示时长（秒）</string>
+    <string name="loop_mode">循环播放</string>
+    <string name="no_secondary_display">未检测到副屏</string>
+    <string name="secondary_display_connected">副屏已连接</string>
+    <string name="permission_required">需要存储权限以访问媒体文件</string>
+    <string name="grant_permission">授予权限</string>
+    <string name="empty_playlist">播放列表为空\n点击添加媒体按钮添加内容</string>
+    <string name="main_screen_playlist">主屏播放列表</string>
+    <string name="secondary_screen_playlist">副屏播放列表</string>
+    <string name="select_media">选择媒体文件</string>
+    <string name="video">视频</string>
+    <string name="image">图片</string>
+    <string name="duration">时长: %s</string>
+    <string name="item_count">%d 项</string>
+</resources>
